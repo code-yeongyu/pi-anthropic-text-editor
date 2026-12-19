@@ -9,7 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- CI uses Bun 1.4.4 (was 1.4.2).
+- CI uses Bun 1.5.0. Development checks use its built-in lint and format commands and stable TypeScript 7.1.2.
+- Declare `typebox` as a runtime dependency instead of relying on the host's dependency layout.
 
 ## [0.1.1] - 2026-09-24
 
