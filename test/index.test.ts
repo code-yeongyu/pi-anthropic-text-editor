@@ -1,8 +1,10 @@
 import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
+
 import type { TextContent } from "@earendil-works/pi-ai";
 import { afterEach, describe, expect, it } from "vitest";
+
 import {
 	ANTHROPIC_TEXT_EDITOR_SECTION,
 	addAnthropicTextEditorToPayload,
