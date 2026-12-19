@@ -47,8 +47,10 @@ pi -e /path/to/pi-anthropic-text-editor/src/index.ts
 
 ## Development
 
+Use Node.js 22.19+ and Bun 1.5.0. Bun is required for `check` and `lint:fix`, not to run the extension.
+
 ```bash
-npm install
+npm ci
 npm test
 npm run typecheck
 npm run check

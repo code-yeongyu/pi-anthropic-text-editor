@@ -6,8 +6,8 @@ import type { TextContent } from "@earendil-works/pi-ai";
 import { afterEach, describe, expect, it } from "vitest";
 
 import {
-	ANTHROPIC_TEXT_EDITOR_SECTION,
 	addAnthropicTextEditorToPayload,
+	ANTHROPIC_TEXT_EDITOR_SECTION,
 	executeTextEditorCommand,
 	isAnthropicTextEditorEnabled,
 } from "../src/index.js";
